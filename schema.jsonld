@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://listingrail.com/#org",
+      "name": "Listingrail",
+      "url": "https://listingrail.com/",
+      "sameAs": [
+        "https://github.com/benthepythondev00",
+        "https://listingrail.com/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://github.com/benthepythondev00/listingrail-raycast#app",
+      "name": "Listingrail for Raycast",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "macOS, Windows",
+      "softwareVersion": "1.0.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "url": "https://github.com/benthepythondev00/listingrail-raycast",
+      "description": "MIT-licensed Raycast extension to search live real-estate and rental listings across 24 US, UK, European, and UAE portals, preview zero-cost sandbox samples, and track daily market changes via the Listingrail API.",
+      "author": {
+        "@id": "https://listingrail.com/#org"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/benthepythondev00/listingrail-raycast#code",
+      "name": "listingrail-raycast",
+      "codeRepository": "https://github.com/benthepythondev00/listingrail-raycast",
+      "programmingLanguage": "TypeScript",
+      "runtimePlatform": "Raycast",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@id": "https://listingrail.com/#org"
+      }
+    }
+  ]
+}

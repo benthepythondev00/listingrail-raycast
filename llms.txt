@@ -1,0 +1,18 @@
+# Listingrail for Raycast
+
+> MIT-licensed Raycast extension (macOS and Windows) for searching live real-estate and rental listings across 24 property portals in 13 countries via https://listingrail.com/, previewing zero-cost sandbox samples, and inspecting daily market diffs.
+
+## Repository Structure
+- [README.md](https://github.com/benthepythondev00/listingrail-raycast/blob/main/README.md): Overview, command reference, 24-portal coverage table, local setup, and Raycast Store publishing steps
+- [package.json](https://github.com/benthepythondev00/listingrail-raycast/blob/main/package.json): Raycast extension manifest (3 commands, 2 preferences, MIT license)
+- [src/lib/listingrail-client.ts](https://github.com/benthepythondev00/listingrail-raycast/blob/main/src/lib/listingrail-client.ts): Typed Listingrail API client (`/v1/sources`, `/v1/sandbox/sample`, `/v1/listings/search`, `/v1/feed-sample`, `/v1/monitors`, `/v1/account`)
+- [src/lib/formatters.ts](https://github.com/benthepythondev00/listingrail-raycast/blob/main/src/lib/formatters.ts): Price, beds/baths, area, CSV, Markdown table, and curl command formatters
+- [tests/lib.test.mjs](https://github.com/benthepythondev00/listingrail-raycast/blob/main/tests/lib.test.mjs): Automated Node.js 22 unit tests
+
+## Official Listingrail Links
+- Homepage: https://listingrail.com/
+- API Docs: https://listingrail.com/docs/
+- Portal Directory: https://listingrail.com/sources/
+- Free API Key Signup (250 credits/month): https://listingrail.com/signup/
+- Pricing & Plans: https://listingrail.com/pricing/
+- Remote MCP Server: https://listingrail.com/mcp/

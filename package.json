@@ -1,0 +1,93 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "listingrail",
+  "title": "Listingrail",
+  "description": "Search live real-estate and rental listings across 24 US, UK, European, and UAE portals, preview zero-cost sandbox samples, and track daily market changes from Raycast.",
+  "icon": "extension-icon.png",
+  "author": "benthepythondev",
+  "categories": [
+    "Developer Tools",
+    "Data",
+    "Web"
+  ],
+  "keywords": [
+    "real-estate",
+    "rentals",
+    "property",
+    "zillow",
+    "rightmove",
+    "idealista",
+    "redfin",
+    "zumper",
+    "listings",
+    "api",
+    "json",
+    "csv"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "title": "Listingrail API Key",
+      "description": "Optional API key (re_...) from listingrail.com/signup/ (250 free credits/month). Required for live custom searches and personal monitors; not needed for portal browsing, sandbox samples, or the daily feed sample.",
+      "type": "password",
+      "placeholder": "re_...",
+      "required": false
+    },
+    {
+      "name": "defaultLimit",
+      "title": "Default Listing Limit",
+      "description": "Default maximum number of listings to return per live search (1-500). 1 credit = 1 listing returned.",
+      "type": "textfield",
+      "default": "25",
+      "placeholder": "25",
+      "required": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "search-listings",
+      "title": "Search Property Listings",
+      "description": "Search live sale and rental listings across 24 property portals or preview instant zero-cost sandbox samples, then copy results as JSON, CSV, or Markdown.",
+      "mode": "view"
+    },
+    {
+      "name": "browse-portals",
+      "title": "Browse Property Portals",
+      "description": "Browse all 24 Listingrail portals across 13 countries, inspect supported filters and location formats, preview free samples, or copy ready-to-run curl snippets.",
+      "mode": "view"
+    },
+    {
+      "name": "market-changes",
+      "title": "Property Market Changes",
+      "description": "Inspect daily new listings, price drops, and removals from your Listingrail monitors or the keyless Manchester Rightmove and Zoopla feed sample.",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.102.7",
+    "@raycast/utils": "^2.3.3"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.0.4",
+    "@types/node": "22.13.10",
+    "@types/react": "19.0.10",
+    "eslint": "^9.22.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/lib.test.mjs",
+    "prepublishOnly": "echo \"\\n\\nIt seems like you are trying to publish the Raycast extension to npm.\\n\\nIf you did intend to publish it to npm, remove the \\`prepublishOnly\\` script and rerun \\`npm publish\\` again.\\nIf you wanted to publish it to the Raycast Store instead, use \\`npm run publish\\` instead.\\n\\n\" && exit 1",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
